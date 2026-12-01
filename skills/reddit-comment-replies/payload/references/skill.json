@@ -1,0 +1,6 @@
+{
+  "key": "reddit.comment.replies",
+  "slug": "reddit-comment-replies",
+  "name": "Reddit 评论回复采集",
+  "version": "1.0.1"
+}
